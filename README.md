@@ -22,9 +22,11 @@ I'm continuously exploring new technologies and improving my development skills.
 
 Currently interested in learning more about:
 
-* Full-stack web development
-* Backend development
-* Database design
+* Systems Architecture and Design
+* Database Design and Management
+* Backend Optimization and API Development
+* Software Testing and Quality Assurance
+* Process Automation and Workflow Optimization
 
 ---
 
